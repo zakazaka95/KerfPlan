@@ -1,0 +1,28 @@
+{
+  "contract": "KerfPlan",
+  "failures": 0,
+  "passed": 12,
+  "scope": "Local unit tests with deterministic model fixtures",
+  "sha256": {
+    "KerfPlan.py": "978121c8e4cedea2aaafa92e004dcb2d19ae6bfa3c87b63fa354bf1b6042ce91",
+    "check_tests.py": "2b9a74cc8798e9cec179e3352bafb9692a0d6d1194089b427635c790eb3c699d",
+    "example.json": "a0cb129e819a0c3cc4d0c16aa3fc4bd98f04afd69b22764d871aec3fa5916709",
+    "local_demo.py": "3c65db43afe73539e73a9f669a33df02a2f90a99c210d3b97afe705769d2eed6",
+    "test_contract.py": "89658300106a4776be60e37c66b9e6c61177114f56a1674a78859db0358263b2"
+  },
+  "skips": 0,
+  "tests": [
+    "test_contract.KerfPlanTests.test_both_dimensions_and_distances_in_a_five_piece_plan",
+    "test_contract.KerfPlanTests.test_complete_prompt_or_reject_before_model_call",
+    "test_contract.KerfPlanTests.test_gap_turn_and_pinned_layout",
+    "test_contract.KerfPlanTests.test_malformed_and_missing_ballots_never_commit",
+    "test_contract.KerfPlanTests.test_maximum_piece_ticket_set",
+    "test_contract.KerfPlanTests.test_one_millimetre_short",
+    "test_contract.KerfPlanTests.test_reproducible_walkthrough",
+    "test_contract.KerfPlanTests.test_three_piece_oracle_all_permutations_rotations_and_cuts",
+    "test_contract.KerfPlanTests.test_too_many_pieces_and_noninteger_dimensions",
+    "test_contract.KerfPlanTests.test_two_plans_cannot_debit_the_same_sheet",
+    "test_contract.KerfPlanTests.test_uncertain_rotation_never_released",
+    "test_contract.KerfPlanTests.test_validator_rebuilds_labels_and_commitment"
+  ]
+}

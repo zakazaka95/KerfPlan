@@ -1,0 +1,140 @@
+{
+  "calls": [
+    {
+      "actor": "owner",
+      "arguments": [
+        "0x2222222222222222222222222222222222222222",
+        "{\"sheet\":\"Birch09\",\"width\":100,\"height\":45,\"gap\":2,\"pieces\":[{\"width\":65,\"height\":45,\"instruction\":\"Keep the printed panel in its supplied orientation. Do not rotate it.\"},{\"width\":45,\"height\":33,\"instruction\":\"The blank panel may be rotated 90 degrees. Either orientation is acceptable.\"}]}"
+      ],
+      "method": "submit_job",
+      "readback_sha256": "744a22873a892c736d793b0192cf2701c44c7c7e82b77c55a0d62034c2addb19",
+      "return_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "verified": {
+        "status": "OFFERED"
+      }
+    },
+    {
+      "actor": "peer",
+      "arguments": [
+        0,
+        "4c757804bd2dcee0772312c1fc2dba2a4b9ab0e93fa1f4d06d686e03b5b9e858"
+      ],
+      "method": "inspect",
+      "readback_sha256": "fb8a3d0f92b2716789ad75368438ca5c7f31e54c8afcc9f185780451f4eb3663",
+      "return_sha256": "6a94b8cb82b29188c4a21218c3f6790e902a285df345ccec8094256acbc4f334",
+      "verified": {
+        "report.layout.height": 45,
+        "report.layout.pieces.1.turn": true,
+        "report.layout.pieces.1.x": 67,
+        "report.layout.unconfirmed_turns": [],
+        "report.layout.width": 100,
+        "status": "FITS"
+      }
+    },
+    {
+      "actor": "owner",
+      "arguments": [
+        0,
+        "6a94b8cb82b29188c4a21218c3f6790e902a285df345ccec8094256acbc4f334"
+      ],
+      "method": "commit_sheet",
+      "readback_sha256": "60b8d9667edc762f8c9b9fa57883dee4c7ce6eb1a059339e18c1165a70104bc4",
+      "return_sha256": "3bddb9ec06a2e40b5eb2f93a944d275e8b41e3c6bb93601fedec71ee77f7e059",
+      "verified": {
+        "status": "COMMITTED"
+      }
+    }
+  ],
+  "contract": "KerfPlan",
+  "final_readback": {
+    "job_hash": "4c757804bd2dcee0772312c1fc2dba2a4b9ab0e93fa1f4d06d686e03b5b9e858",
+    "locked": {
+      "chain": 61997,
+      "contract": "0x4444444444444444444444444444444444444444",
+      "id": 0,
+      "job": {
+        "gap": 2,
+        "height": 45,
+        "pieces": [
+          {
+            "height": 45,
+            "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it.",
+            "width": 65
+          },
+          {
+            "height": 33,
+            "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable.",
+            "width": 45
+          }
+        ],
+        "sheet": "Birch09",
+        "width": 100
+      },
+      "owner": "0x1111111111111111111111111111111111111111",
+      "peer": "0x2222222222222222222222222222222222222222",
+      "schema": "KerfPlan/1"
+    },
+    "plan_hash": "6a94b8cb82b29188c4a21218c3f6790e902a285df345ccec8094256acbc4f334",
+    "report": {
+      "ballot": {
+        "binding": "4c757804bd2dcee0772312c1fc2dba2a4b9ab0e93fa1f4d06d686e03b5b9e858",
+        "labels": {
+          "P0": "FIXED",
+          "P1": "FREE"
+        },
+        "prompt_bytes": 775,
+        "prompt_sha256": "84414f6c895cc2df63dcb6718f3043f456b2fad20893cf5213f517896b9a7525"
+      },
+      "decision": "FITS",
+      "layout": {
+        "height": 45,
+        "pieces": [
+          {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33,
+            "x": 67,
+            "y": 0
+          }
+        ],
+        "tree": {
+          "first": {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65
+          },
+          "offset": 67,
+          "second": {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33
+          },
+          "type": "X"
+        },
+        "unconfirmed_turns": [],
+        "width": 100
+      }
+    },
+    "status": "COMMITTED"
+  },
+  "fixture_sha256": "a0cb129e819a0c3cc4d0c16aa3fc4bd98f04afd69b22764d871aec3fa5916709",
+  "model_calls": 2,
+  "scope": "LOCAL ONLY. Synthetic addresses and fixed classifications. No chain or live model.",
+  "source_sha256": "978121c8e4cedea2aaafa92e004dcb2d19ae6bfa3c87b63fa354bf1b6042ce91",
+  "view": "get_job"
+}

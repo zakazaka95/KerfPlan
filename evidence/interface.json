@@ -1,0 +1,90 @@
+{
+  "contract": "KerfPlan",
+  "interface": {
+    "ctor": {
+      "kwparams": {},
+      "params": []
+    },
+    "methods": {
+      "commit_sheet": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "plan_hash",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "string"
+      },
+      "get_job": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "inspect": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "job_hash",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "dict"
+      },
+      "layout": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "plan_hash",
+            "string"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "submit_job": {
+        "kwparams": {},
+        "params": [
+          [
+            "fabricator",
+            "string"
+          ],
+          [
+            "job_json",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "int"
+      }
+    }
+  },
+  "scope": "Local SDK schema and return serialization checks",
+  "verified_views": [
+    "get_job",
+    "layout"
+  ]
+}

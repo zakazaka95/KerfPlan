@@ -1,0 +1,69 @@
+{
+  "contract": "KerfPlan",
+  "view": "get_job",
+  "scenario": "A 2 mm cut allowance makes this an exact fit only if one panel can turn.",
+  "inputs": {
+    "job": {
+      "sheet": "Birch09",
+      "width": 100,
+      "height": 45,
+      "gap": 2,
+      "pieces": [
+        {
+          "width": 65,
+          "height": 45,
+          "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it."
+        },
+        {
+          "width": 45,
+          "height": 33,
+          "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable."
+        }
+      ]
+    }
+  },
+  "labels": {
+    "P0": "FIXED",
+    "P1": "FREE"
+  },
+  "steps": [
+    {
+      "actor": "owner",
+      "method": "submit_job",
+      "args": [
+        "$peer",
+        ":job"
+      ],
+      "expect": {
+        "status": "OFFERED"
+      }
+    },
+    {
+      "actor": "peer",
+      "method": "inspect",
+      "args": [
+        0,
+        "@job_hash"
+      ],
+      "expect": {
+        "status": "FITS",
+        "report.layout.width": 100,
+        "report.layout.height": 45,
+        "report.layout.pieces.1.x": 67,
+        "report.layout.pieces.1.turn": true,
+        "report.layout.unconfirmed_turns": []
+      }
+    },
+    {
+      "actor": "owner",
+      "method": "commit_sheet",
+      "args": [
+        0,
+        "@plan_hash"
+      ],
+      "expect": {
+        "status": "COMMITTED"
+      }
+    }
+  ]
+}

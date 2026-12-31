@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "constructor and storage",
+    "return and readback equality for every write",
+    "wrong actor rejected without mutation",
+    "callback serialization",
+    "captured validator accepts matching evidence",
+    "altered binding rejected",
+    "failed leader rejected",
+    "incomplete validator evidence rejected"
+  ],
+  "contract": "KerfPlan",
+  "fixture_sha256": "a0cb129e819a0c3cc4d0c16aa3fc4bd98f04afd69b22764d871aec3fa5916709",
+  "genlayer_test": "0.30.2",
+  "runner_header": "# { \"Depends\": \"py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0\" }",
+  "runner_release": "v0.6.0-rc20",
+  "scope": "Offline GenLayer Direct Mode. Controlled classifications, no chain transactions.",
+  "source_sha256": "978121c8e4cedea2aaafa92e004dcb2d19ae6bfa3c87b63fa354bf1b6042ce91",
+  "status": "COMMITTED",
+  "steps": [
+    "submit_job",
+    "inspect",
+    "commit_sheet"
+  ]
+}

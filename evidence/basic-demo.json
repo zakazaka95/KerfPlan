@@ -1,0 +1,459 @@
+{
+  "name": "KerfPlan",
+  "sourceSha256": "978121c8e4cedea2aaafa92e004dcb2d19ae6bfa3c87b63fa354bf1b6042ce91",
+  "fixtureSha256": "a0cb129e819a0c3cc4d0c16aa3fc4bd98f04afd69b22764d871aec3fa5916709",
+  "chainId": 61997,
+  "transactions": {
+    "deployment": {
+      "hash": "0xea0d27c4293a1fb968c53196a4e5c5ddc3beeae85323b50b3e798c1636d6bc80",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xea0d27c4293a1fb968c53196a4e5c5ddc3beeae85323b50b3e798c1636d6bc80",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x7D1B2b3fD898cB769bAc616e9775d782bC2fC209",
+      "recipient": "0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:27:48.882054+00:00"
+    },
+    "step-1-submit_job": {
+      "hash": "0x946f3cef71abf1a9532254a547f9204bde4210e14ef36fd872ee4e1cdeb0373a",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x946f3cef71abf1a9532254a547f9204bde4210e14ef36fd872ee4e1cdeb0373a",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x7D1B2b3fD898cB769bAc616e9775d782bC2fC209",
+      "recipient": "0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:28:17.912039+00:00"
+    },
+    "step-2-inspect": {
+      "hash": "0x3c84e61f9d76ffb01883858e267379da3b321db1854696e72be8bb53d495a910",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x3c84e61f9d76ffb01883858e267379da3b321db1854696e72be8bb53d495a910",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x4D9467C58629359E3FE37ab0F999ac4c1AC06C73",
+      "recipient": "0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:28:52.089219+00:00"
+    },
+    "step-3-commit_sheet": {
+      "hash": "0x98f5c2a3e5b3f4f3fb637992f3f82cfaf0d0b096ab876ae5495bb884bae360cd",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x98f5c2a3e5b3f4f3fb637992f3f82cfaf0d0b096ab876ae5495bb884bae360cd",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x7D1B2b3fD898cB769bAc616e9775d782bC2fC209",
+      "recipient": "0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:29:24.589377+00:00"
+    }
+  },
+  "steps": [
+    {
+      "key": "step-1-submit_job",
+      "actor": "owner",
+      "method": "submit_job",
+      "arguments": [
+        "0x4D9467C58629359E3FE37ab0F999ac4c1AC06C73",
+        "{\"sheet\":\"Birch09\",\"width\":100,\"height\":45,\"gap\":2,\"pieces\":[{\"width\":65,\"height\":45,\"instruction\":\"Keep the printed panel in its supplied orientation. Do not rotate it.\"},{\"width\":45,\"height\":33,\"instruction\":\"The blank panel may be rotated 90 degrees. Either orientation is acceptable.\"}]}"
+      ],
+      "readback": {
+        "job_hash": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+        "locked": {
+          "chain": 61997,
+          "contract": "0x61471fd2fd66ed7d6f722f23e144249e945b8a7e",
+          "id": 0,
+          "job": {
+            "gap": 2,
+            "height": 45,
+            "pieces": [
+              {
+                "height": 45,
+                "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it.",
+                "width": 65
+              },
+              {
+                "height": 33,
+                "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable.",
+                "width": 45
+              }
+            ],
+            "sheet": "Birch09",
+            "width": 100
+          },
+          "owner": "0x7d1b2b3fd898cb769bac616e9775d782bc2fc209",
+          "peer": "0x4d9467c58629359e3fe37ab0f999ac4c1ac06c73",
+          "schema": "KerfPlan/1"
+        },
+        "status": "OFFERED"
+      }
+    },
+    {
+      "key": "step-2-inspect",
+      "actor": "peer",
+      "method": "inspect",
+      "arguments": [
+        0,
+        "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559"
+      ],
+      "readback": {
+        "job_hash": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+        "locked": {
+          "chain": 61997,
+          "contract": "0x61471fd2fd66ed7d6f722f23e144249e945b8a7e",
+          "id": 0,
+          "job": {
+            "gap": 2,
+            "height": 45,
+            "pieces": [
+              {
+                "height": 45,
+                "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it.",
+                "width": 65
+              },
+              {
+                "height": 33,
+                "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable.",
+                "width": 45
+              }
+            ],
+            "sheet": "Birch09",
+            "width": 100
+          },
+          "owner": "0x7d1b2b3fd898cb769bac616e9775d782bc2fc209",
+          "peer": "0x4d9467c58629359e3fe37ab0f999ac4c1ac06c73",
+          "schema": "KerfPlan/1"
+        },
+        "plan_hash": "4112b5597ccc93144c3fe30e9c7c849e325d9d62ae77febaa3b5a1ea95ba0d98",
+        "report": {
+          "ballot": {
+            "binding": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+            "labels": {
+              "P0": "FIXED",
+              "P1": "FREE"
+            },
+            "prompt_bytes": 775,
+            "prompt_sha256": "84414f6c895cc2df63dcb6718f3043f456b2fad20893cf5213f517896b9a7525"
+          },
+          "decision": "FITS",
+          "layout": {
+            "height": 45,
+            "pieces": [
+              {
+                "height": 45,
+                "part": 0,
+                "turn": false,
+                "type": "PART",
+                "width": 65,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "height": 45,
+                "part": 1,
+                "turn": true,
+                "type": "PART",
+                "width": 33,
+                "x": 67,
+                "y": 0
+              }
+            ],
+            "tree": {
+              "first": {
+                "height": 45,
+                "part": 0,
+                "turn": false,
+                "type": "PART",
+                "width": 65
+              },
+              "offset": 67,
+              "second": {
+                "height": 45,
+                "part": 1,
+                "turn": true,
+                "type": "PART",
+                "width": 33
+              },
+              "type": "X"
+            },
+            "unconfirmed_turns": [],
+            "width": 100
+          }
+        },
+        "status": "FITS"
+      }
+    },
+    {
+      "key": "step-3-commit_sheet",
+      "actor": "owner",
+      "method": "commit_sheet",
+      "arguments": [
+        0,
+        "4112b5597ccc93144c3fe30e9c7c849e325d9d62ae77febaa3b5a1ea95ba0d98"
+      ],
+      "readback": {
+        "job_hash": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+        "locked": {
+          "chain": 61997,
+          "contract": "0x61471fd2fd66ed7d6f722f23e144249e945b8a7e",
+          "id": 0,
+          "job": {
+            "gap": 2,
+            "height": 45,
+            "pieces": [
+              {
+                "height": 45,
+                "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it.",
+                "width": 65
+              },
+              {
+                "height": 33,
+                "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable.",
+                "width": 45
+              }
+            ],
+            "sheet": "Birch09",
+            "width": 100
+          },
+          "owner": "0x7d1b2b3fd898cb769bac616e9775d782bc2fc209",
+          "peer": "0x4d9467c58629359e3fe37ab0f999ac4c1ac06c73",
+          "schema": "KerfPlan/1"
+        },
+        "plan_hash": "4112b5597ccc93144c3fe30e9c7c849e325d9d62ae77febaa3b5a1ea95ba0d98",
+        "report": {
+          "ballot": {
+            "binding": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+            "labels": {
+              "P0": "FIXED",
+              "P1": "FREE"
+            },
+            "prompt_bytes": 775,
+            "prompt_sha256": "84414f6c895cc2df63dcb6718f3043f456b2fad20893cf5213f517896b9a7525"
+          },
+          "decision": "FITS",
+          "layout": {
+            "height": 45,
+            "pieces": [
+              {
+                "height": 45,
+                "part": 0,
+                "turn": false,
+                "type": "PART",
+                "width": 65,
+                "x": 0,
+                "y": 0
+              },
+              {
+                "height": 45,
+                "part": 1,
+                "turn": true,
+                "type": "PART",
+                "width": 33,
+                "x": 67,
+                "y": 0
+              }
+            ],
+            "tree": {
+              "first": {
+                "height": 45,
+                "part": 0,
+                "turn": false,
+                "type": "PART",
+                "width": 65
+              },
+              "offset": 67,
+              "second": {
+                "height": 45,
+                "part": 1,
+                "turn": true,
+                "type": "PART",
+                "width": 33
+              },
+              "type": "X"
+            },
+            "unconfirmed_turns": [],
+            "width": 100
+          }
+        },
+        "status": "COMMITTED"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "method": "layout",
+      "arguments": [
+        0,
+        "4112b5597ccc93144c3fe30e9c7c849e325d9d62ae77febaa3b5a1ea95ba0d98"
+      ],
+      "readback": {
+        "height": 45,
+        "pieces": [
+          {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33,
+            "x": 67,
+            "y": 0
+          }
+        ],
+        "tree": {
+          "first": {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65
+          },
+          "offset": 67,
+          "second": {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33
+          },
+          "type": "X"
+        },
+        "unconfirmed_turns": [],
+        "width": 100
+      }
+    }
+  ],
+  "state": "VERIFIED",
+  "actors": {
+    "owner": "0x7D1B2b3fD898cB769bAc616e9775d782bC2fC209",
+    "peer": "0x4D9467C58629359E3FE37ab0F999ac4c1AC06C73"
+  },
+  "contractAddress": "0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0x61471fd2fD66eD7D6f722F23e144249E945B8a7E",
+  "deployedSourceRawSha256": "978121c8e4cedea2aaafa92e004dcb2d19ae6bfa3c87b63fa354bf1b6042ce91",
+  "deployedSourceNormalizedSha256": "c14e3092fb1621eb51a4c20b875598b1866a5ff1ec80277d4e6388024f250846",
+  "sourceByteIdentical": true,
+  "matchingDeployedSource": true,
+  "testnetOnly": true,
+  "network": "GenLayer Studio Devnet",
+  "transactionValue": "0",
+  "view": "get_job",
+  "finalState": {
+    "job_hash": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+    "locked": {
+      "chain": 61997,
+      "contract": "0x61471fd2fd66ed7d6f722f23e144249e945b8a7e",
+      "id": 0,
+      "job": {
+        "gap": 2,
+        "height": 45,
+        "pieces": [
+          {
+            "height": 45,
+            "instruction": "Keep the printed panel in its supplied orientation. Do not rotate it.",
+            "width": 65
+          },
+          {
+            "height": 33,
+            "instruction": "The blank panel may be rotated 90 degrees. Either orientation is acceptable.",
+            "width": 45
+          }
+        ],
+        "sheet": "Birch09",
+        "width": 100
+      },
+      "owner": "0x7d1b2b3fd898cb769bac616e9775d782bc2fc209",
+      "peer": "0x4d9467c58629359e3fe37ab0f999ac4c1ac06c73",
+      "schema": "KerfPlan/1"
+    },
+    "plan_hash": "4112b5597ccc93144c3fe30e9c7c849e325d9d62ae77febaa3b5a1ea95ba0d98",
+    "report": {
+      "ballot": {
+        "binding": "d3133ff4a24215fc0573a1dc011d096c40df8124697ea6c86c52e2aa46fc2559",
+        "labels": {
+          "P0": "FIXED",
+          "P1": "FREE"
+        },
+        "prompt_bytes": 775,
+        "prompt_sha256": "84414f6c895cc2df63dcb6718f3043f456b2fad20893cf5213f517896b9a7525"
+      },
+      "decision": "FITS",
+      "layout": {
+        "height": 45,
+        "pieces": [
+          {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65,
+            "x": 0,
+            "y": 0
+          },
+          {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33,
+            "x": 67,
+            "y": 0
+          }
+        ],
+        "tree": {
+          "first": {
+            "height": 45,
+            "part": 0,
+            "turn": false,
+            "type": "PART",
+            "width": 65
+          },
+          "offset": 67,
+          "second": {
+            "height": 45,
+            "part": 1,
+            "turn": true,
+            "type": "PART",
+            "width": 33
+          },
+          "type": "X"
+        },
+        "unconfirmed_turns": [],
+        "width": 100
+      }
+    },
+    "status": "COMMITTED"
+  },
+  "demo": "Public synthetic case 0. Contract calls use only the listed inputs. Consensus labels and states were read from Studio.",
+  "basicPathSuccessful": true,
+  "verifiedAt": "2026-12-31T07:30:13.422Z"
+}
